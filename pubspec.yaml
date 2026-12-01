@@ -1,0 +1,16 @@
+name: gestion_empleados
+description: App de gestion de empleados (CRUD con SQLite).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.0   # Base de datos SQLite
+  path: ^1.8.0      # Para armar la ruta del archivo de la base de datos
+
+flutter:
+  uses-material-design: true

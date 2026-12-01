@@ -1,0 +1,16 @@
+workflows:
+  apk:
+    name: Generar APK Gestion Empleados
+    instance_type: mac_mini_m2
+    max_build_duration: 30
+    environment:
+      flutter: stable
+    scripts:
+      - name: Preparar proyecto Android
+        script: flutter create --project-name gestion_empleados --platforms android .
+      - name: Descargar dependencias
+        script: flutter pub get
+      - name: Compilar APK
+        script: flutter build apk --release
+    artifacts:
+      - build/app/outputs/flutter-apk/app-release.apk
